@@ -1,8 +1,7 @@
 package main
 
-import "fmt"
-
 func main() {
-	fmt.Println("Hello, World!")
-
+	s := StackInit(10)
+	s.Push(10)
+	s.Pop()
 }

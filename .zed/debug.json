@@ -1,0 +1,13 @@
+[
+  {
+    "label": "Debugger Go",
+    "adapter": "Delve",
+    "request": "launch",
+    "mode": "debug",
+    "program": "stack/main.go",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "args": [],
+    "buildFlags": [],
+    "env": {}
+  }
+]
